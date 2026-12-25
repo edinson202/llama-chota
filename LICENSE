@@ -1,0 +1,75 @@
+LICENCIA PROPIETARIA — TODOS LOS DERECHOS RESERVADOS
+=====================================================
+
+Copyright © 2026 Edinson (github.com/edinson202). Todos los derechos reservados.
+
+Este repositorio y sus contenidos —incluidos, entre otros, el código fuente, la
+estructura, el diseño visual, los textos editoriales, los datos estructurados
+creados para el proyecto, las ilustraciones, la recopilación de fuentes y la
+selección/ordenación de la información— están protegidos por las leyes de
+propiedad intelectual y los tratados internacionales aplicables.
+
+No se concede al público licencia alguna de uso, salvo la necesaria para
+visualizar la página pública. Se permite enlazar y compartir la URL pública
+exclusivamente para consulta personal no comercial y sin modificación.
+
+Queda terminantemente prohibido, sin autorización previa y por escrito del
+titular de los derechos:
+
+  1. Copiar, reproducir, duplicar, distribuir, publicar, transmitir,
+     comunicar o poner a disposición del público todo o parte del repositorio.
+  2. Modificar, adaptar, traducir, transformar, preparar obras derivadas,
+     descompilar o realizar ingeniería inversa.
+  3. Usar con fines comerciales, lucrativos, publicitarios, corporativos,
+     electorales, políticos, institucionales o de cualquier otro tipo de
+     explotación económica.
+  4. Incorporar el contenido o el código a productos, servicios, aplicaciones,
+     bases de datos o modelos de inteligencia artificial, ni usarlo para el
+     entrenamiento, ajuste, evaluación o generación de modelos de IA.
+  5. Extraer el contenido de manera masiva o automatizada (scraping, bots,
+     minería de datos) o eludir medidas técnicas de protección.
+  6. Retirar, ocultar o alterar avisos de derechos de autor, créditos o
+     licencias de terceros.
+
+Cualquier uso no autorizado expresamente será responsabilidad del infractor.
+Las citas breves con fines de estudio, crítica o investigación quedan sujetas
+únicamente a lo que permita la ley aplicable y exigen atribución clara a la
+fuente y al autor del proyecto.
+
+MATERIALES DE TERCEROS
+----------------------
+La licencia propietaria anterior se aplica sin perjuicio de los derechos de
+terceros. El repositorio incluye y cita materiales cuyos autores o licencias
+conservan sus propios términos:
+
+- Citas textuales y referencias de fuentes históricas, académicas, oficiales
+  y periodísticas: pertenecen a sus respectivos autores y se incluyen con fines
+  de investigación y cita. No se reclama propiedad sobre ellas.
+- Fotografías de Wikimedia Commons (crédito visible en la web y en README):
+  * Puente Cumbil en Llama, Chota — Vladimir Terán Altamirano — CC BY 2.0.
+  * Catedral de Chota desde la plaza — LensOfTime — CC BY 4.0.
+  * Valle Cochabambino — Municipalidad Distrital de Cochabamba — CC BY-SA 4.0.
+  * Las Pampas, San Juan de Licupís — Giraldo Manay — CC BY-SA 3.0.
+  Estas fotografías mantienen sus licencias Creative Commons; sus términos
+  prevalecen sobre esta licencia en lo relativo a esas imágenes.
+- Tipografías Fraunces, Instrument Sans e IBM Plex Mono: SIL Open Font License
+  1.1.
+- Límite distrital: datos de colaboradores de OpenStreetMap, Open Database
+  License (ODbL).
+- Sitios enlazados y documentos citados: son responsabilidad de sus titulares.
+
+TITULAR
+-------
+Edinson (github.com/edinson202)
+Proyecto: Llama, Chota — Archivo vivo de un distrito.
+
+Para solicitar autorización de uso: abrir una incidencia en el repositorio
+https://github.com/edinson202/llama-chota.
+
+English summary: All rights reserved. No part of this repository or the
+website (code, design, original text, data compilation, illustrations) may be
+copied, distributed, modified, reused commercially, scraped, or used for AI
+training without prior written permission. Viewing the public page and sharing
+its URL for personal non-commercial reference is permitted. Third-party
+quoted works, photographs, fonts and OpenStreetMap data remain subject to
+their own licenses and rights.

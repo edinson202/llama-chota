@@ -1,0 +1,13 @@
+{
+  "name": "Llama, Chota — Archivo vivo",
+  "short_name": "Llama · Chota",
+  "description": "Archivo vivo y museo de papel sobre el distrito de Llama (Chota, Cajamarca).",
+  "lang": "es",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0E1C1A",
+  "theme_color": "#0E1C1A",
+  "icons": [
+    {"src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
